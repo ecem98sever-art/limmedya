@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lim Medya web sitesi</title>
+<meta name="claude:search" content="Bir reklam ajansı için tek sayfalık Türkçe web sitesi taslağı: ana sayfa, hizmetler, çalışma süreci, 6 örnek çalışma içeren referanslar ve iletişim formu. Limon yeşili ve siyah renklerle, telefon ekranında Instagram akışı ve reklam paneli çizimi olan cesur bir ajans sitesi.">
+<link rel="icon" href="logo/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: confident, lively agency, plain Turkish copy
+   IDEA a campaign feed: the site behaves like a brand's Instagram grid and ad dashboard laid out on a poster
+   PICTURE a large phone showing a lime-branded post grid, with an ad-results card and a story ring floating beside it
+   COLOUR lime #c6f432 dominant field, ink #0f1210, sharp accent coral #ff5a4e; night keeps lime as accent on #0f1210
+   TYPE Archivo expanded 800 display + Inter text
+   LAYOUT laptop: title band across the top, phone scene full width under it in a lime field; phone: title, scene, buttons */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1210);--ink:light-dark(#0f1210,#f2f5ee);--soft:light-dark(#4a5048,#b7bdb3);--lime:#c6f432;--lime2:light-dark(#b2e01c,#a9d61a);--coral:#ff5a4e;--card:light-dark(#f4f7ec,#181c18);--line:light-dark(#dfe5d4,#2a302a);--onlime:#0f1210}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+img,svg{max-width:100%}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(40px,6vw,96px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;font-stretch:118%;font-weight:800;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,6.4vw,84px)}
+h2{font-size:clamp(32px,4vw,52px)}
+h3{font-size:21px;font-stretch:110%}
+p{margin:0}
+.lead{font-size:18px;color:var(--soft);max-width:60ch}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer;font-size:16px;font-family:inherit;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.btn.ghost{background:transparent;color:var(--ink)}
+/* nav */
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding:12px max(5vw,16px);max-width:1240px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:10px;font-family:Archivo,sans-serif;font-stretch:125%;font-weight:900;font-size:22px;text-decoration:none;letter-spacing:-.02em}
+.logo .lg{width:32px;height:32px;flex:none}
+.menu{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+.menu a{text-decoration:none;padding:10px 12px;border-radius:999px;font-weight:500}
+.menu a:hover{background:var(--card)}
+.menu .btn{min-height:42px;padding:0 18px;margin-left:6px}
+/* hero */
+.hero{padding-bottom:0}
+.htop{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px;align-items:end}
+.htop .side{display:grid;gap:22px}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+.scene{margin-top:40px;background:var(--lime);border-radius:28px 28px 0 0;position:relative;overflow:hidden}
+.scene svg{display:block;width:100%;height:auto}
+.chips{position:absolute;left:clamp(16px,3vw,40px);bottom:clamp(16px,3vw,36px);display:flex;flex-wrap:wrap;gap:8px;max-width:40%}
+.chips span{background:var(--onlime);color:var(--lime);padding:8px 14px;border-radius:999px;font-weight:600;font-size:14px;white-space:nowrap}
+/* services */
+.lime{background:var(--lime);color:var(--onlime)}
+.lime .lead{color:#2d3428}
+.svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:40px}
+.s{background:#fff;color:var(--onlime);border-radius:22px;padding:28px;display:grid;grid-template-columns:84px minmax(0,1fr);gap:20px;align-items:start}
+.s svg{width:84px;height:84px}
+.s p{color:#3d443a;margin-top:8px}
+.s ul{margin:14px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.s li{font-size:14px;background:#eef5d6;padding:5px 11px;border-radius:999px}
+.shead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:44px;border-top:3px solid var(--ink)}
+.st{padding:24px 22px 8px 0;position:relative}
+.st b{display:block;font-family:Archivo,sans-serif;font-stretch:125%;font-weight:900;font-size:56px;line-height:1;color:var(--lime2);-webkit-text-stroke:1.5px var(--ink);margin-bottom:14px}
+.st p{color:var(--soft);margin-top:8px}
+/* references */
+.refs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px}
+.r{position:relative}
+.tag{position:absolute;top:12px;left:12px;background:#fff;color:#0f1210;font-size:13px;font-weight:600;padding:5px 11px;border-radius:999px}
+.r svg{aspect-ratio:1/1!important}
+.r{border-radius:22px;overflow:hidden;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column}
+.r svg{display:block;width:100%;height:auto;aspect-ratio:4/3}
+.r div{padding:20px 22px 24px}
+.r small{color:var(--soft);font-size:14px}
+.r h3{margin:4px 0 8px}
+.r p{color:var(--soft)}
+.note{margin-top:18px;font-size:14px;color:var(--soft)}
+.logos{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.logos span{border:1.5px dashed var(--line);border-radius:14px;padding:14px 22px;color:var(--soft);font-weight:600}
+/* contact */
+.dark{background:var(--onlime);color:#f2f5ee}
+.dark .lead{color:#b7bdb3}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.info{display:grid;gap:18px;margin-top:30px}
+.info div{display:grid;grid-template-columns:120px minmax(0,1fr);gap:12px;border-top:1px solid #2a302a;padding-top:14px}
+.info dt{color:#8f978b}
+.info dd{margin:0;font-weight:500}
+form{background:#181c18;border-radius:24px;padding:clamp(20px,3vw,34px);display:grid;gap:16px;border:1px solid #2a302a}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+label{display:grid;gap:6px;font-size:14px;color:#c9cfc4;font-weight:500}
+input,select,textarea{font:16px Inter,sans-serif;padding:13px 14px;border-radius:12px;border:1.5px solid #343b33;background:#0f1210;color:#f2f5ee;width:100%}
+textarea{min-height:110px;resize:vertical}
+.pick{display:flex;flex-wrap:wrap;gap:8px}
+.pick label{display:inline-flex;align-items:center;gap:8px;border:1.5px solid #343b33;border-radius:999px;padding:9px 14px;cursor:pointer;color:#f2f5ee;min-height:44px}
+.pick input{width:auto;accent-color:var(--lime)}
+.pick label:has(input:checked){background:var(--lime);color:var(--onlime);border-color:var(--lime)}
+form .btn{background:var(--lime);color:var(--onlime);border-color:var(--lime);justify-self:start}
+.ok{display:none;background:var(--lime);color:var(--onlime);border-radius:14px;padding:14px 16px;font-weight:600}
+.ok.show{display:block}
+.err{color:var(--coral);font-size:14px;min-height:1em}
+footer{background:var(--onlime);color:#b7bdb3;border-top:1px solid #2a302a}
+.foot{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}
+.foot .logo{color:#f2f5ee}
+.foot nav{display:flex;flex-wrap:wrap;gap:18px}
+.foot a{text-decoration:none}
+.foot a:hover{color:var(--lime)}
+@media(max-width:900px){.htop,.shead,.cgrid{grid-template-columns:minmax(0,1fr)}.htop{gap:24px}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.refs{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:700px){.menu a:not(.btn){display:none}.svc{grid-template-columns:minmax(0,1fr)}.chips{position:static;max-width:none;padding:0 16px 18px}}
+@media(max-width:600px){.refs,.row,.steps{grid-template-columns:minmax(0,1fr)}.s{grid-template-columns:minmax(0,1fr)}.s svg{width:64px;height:64px}.info div{grid-template-columns:minmax(0,1fr);gap:2px}.scene{border-radius:20px 20px 0 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}#ring{animation:none!important}}
+@keyframes spin{to{transform:rotate(360deg)}}
+</style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a class="logo" href="#ana-sayfa"><svg class="lg" viewBox="0 0 512 512" aria-hidden="true"><circle cx="256" cy="256" r="256" fill="#c6f432"/><path d="M186 132h68v186h104v62H186z" fill="#0f1210"/></svg>Lim Medya</a>
+    <nav class="menu" aria-label="Ana menü">
+      <a href="#hizmetler">Hizmetler</a>
+      <a href="#surec">Süreç</a>
+      <a href="#referanslar">Referanslar</a>
+      <a class="btn" href="#iletisim">Teklif al</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="band hero" id="ana-sayfa">
+  <div class="wrap">
+    <div class="htop">
+      <h1>Markanızı akışta durduran ajans.</h1>
+      <div class="side">
+        <p class="lead">Lim Medya; sosyal medya yönetimi, Meta reklamları, içerik üretimi ve web sitesini tek ekipte toplar. Siz işinize odaklanın, hesaplarınız her gün çalışsın.</p>
+        <div class="acts">
+          <a class="btn" href="#iletisim">Ücretsiz ön görüşme</a>
+          <a class="btn ghost" href="tel:+905464714570">0546 471 45 70</a>
+                  </div>
+      </div>
+    </div>
+    <div class="scene" aria-hidden="true">
+      <svg viewBox="0 0 1240 520" preserveAspectRatio="xMidYMax slice">
+        <defs>
+          <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f1f4ea"/></linearGradient>
+          <linearGradient id="t1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7a62"/><stop offset="1" stop-color="#ff4a4a"/></linearGradient>
+          <linearGradient id="t2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d231c"/><stop offset="1" stop-color="#394236"/></linearGradient>
+          <linearGradient id="t3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd84a"/><stop offset="1" stop-color="#ffb21d"/></linearGradient>
+          <linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff5a4e"/><stop offset=".5" stop-color="#ffcf3a"/><stop offset="1" stop-color="#0f1210"/></linearGradient>
+          <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#0f1210" opacity=".13"/></pattern>
+        </defs>
+        <rect width="1240" height="520" fill="url(#dots)"/>
+        <circle cx="620" cy="560" r="330" fill="#b2e01c"/>
+        <circle cx="620" cy="560" r="230" fill="#a4d214"/>
+        <!-- rising bars, left -->
+        <g transform="translate(110 150)">
+          <rect x="0" y="0" width="300" height="220" rx="22" fill="#0f1210"/>
+          <text x="24" y="40" fill="#c6f432" font-family="Archivo,sans-serif" font-weight="800" font-size="18">Reklam paneli</text>
+          <text x="24" y="64" fill="#8f978b" font-family="Inter,sans-serif" font-size="14">Haftalık erişim</text>
+          <g id="bars"></g>
+          <line x1="24" y1="196" x2="276" y2="196" stroke="#343b33"/>
+        </g>
+        <!-- phone -->
+        <g transform="translate(470 40)">
+          <rect x="18" y="22" width="300" height="560" rx="44" fill="#0f1210" opacity=".18"/>
+          <rect x="0" y="0" width="300" height="560" rx="44" fill="#0f1210"/>
+          <rect x="12" y="12" width="276" height="536" rx="34" fill="url(#scr)"/>
+          <rect x="112" y="22" width="76" height="20" rx="10" fill="#0f1210"/>
+          <circle cx="56" cy="88" r="26" fill="none" stroke="url(#rg)" stroke-width="4"/>
+          <circle cx="56" cy="88" r="20" fill="#c6f432"/>
+          <text x="56" y="95" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="900" font-size="18" fill="#0f1210">L</text>
+          <text x="96" y="84" font-family="Archivo,sans-serif" font-weight="800" font-size="16" fill="#0f1210">markanız</text>
+          <text x="96" y="104" font-family="Inter,sans-serif" font-size="13" fill="#5a6156">Gönderi · Takipçi · Takip</text>
+          <rect x="36" y="128" width="228" height="34" rx="10" fill="#0f1210"/>
+          <text x="150" y="150" text-anchor="middle" font-family="Inter,sans-serif" font-weight="600" font-size="14" fill="#fff">Takip et</text>
+          <g id="grid"></g>
+        </g>
+        <!-- story / result card right -->
+        <g transform="translate(850 110)">
+          <rect x="0" y="0" width="280" height="150" rx="22" fill="#ffffff"/>
+          <circle cx="44" cy="46" r="20" fill="#ff5a4e"/>
+          <path d="M36 46 l6 6 l11 -13" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="76" y="42" font-family="Archivo,sans-serif" font-weight="800" font-size="17" fill="#0f1210">Kampanya yayında</text>
+          <text x="76" y="62" font-family="Inter,sans-serif" font-size="13" fill="#5a6156">Instagram + Facebook</text>
+          <rect x="24" y="90" width="232" height="12" rx="6" fill="#eef5d6"/>
+          <rect x="24" y="90" width="164" height="12" rx="6" fill="#c6f432"/>
+          <text x="24" y="128" font-family="Inter,sans-serif" font-size="13" fill="#5a6156">Bütçe planına göre ilerliyor</text>
+        </g>
+        <g transform="translate(990 360)">
+          <g id="ring" style="transform-origin:0 0;animation:spin 14s linear infinite"><circle r="58" fill="none" stroke="#0f1210" stroke-width="3" stroke-dasharray="6 10"/></g>
+          <circle r="44" fill="#0f1210"/>
+          <path d="M-12 -16 L18 0 L-12 16 Z" fill="#c6f432"/>
+        </g>
+      </svg>
+      <div class="chips"><span>Sosyal medya</span><span>Meta reklamları</span><span>İçerik</span><span>Web</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band lime" id="hizmetler">
+  <div class="wrap">
+    <div class="shead">
+      <h2>Dört hizmet, tek ekip, tek rapor.</h2>
+      <p class="lead">İster tek bir hizmet alın, ister hepsini birlikte. Her ay sonunda neyi neden yaptığımızı sade bir raporla anlatırız.</p>
+    </div>
+    <div class="svc" id="svc"></div>
+  </div>
+</section>
+
+<section class="band" id="surec">
+  <div class="wrap">
+    <h2>Nasıl çalışıyoruz?</h2>
+    <div class="steps" id="steps"></div>
+  </div>
+</section>
+
+<section class="band" id="referanslar" style="background:var(--card)">
+  <div class="wrap">
+    <div class="shead">
+      <h2>Referanslar</h2>
+      <p class="lead">Farklı sektörler için nasıl içerik ve reklam ürettiğimizi gösteren örnek çalışmalar. Markalar hayalidir; tarzımızı görmeniz için hazırlandı.</p>
+    </div>
+    <div class="refs" id="refs"></div>
+  </div>
+</section>
+
+<section class="band dark" id="iletisim">
+  <div class="wrap cgrid">
+    <div>
+      <h2>Markanızı birlikte büyütelim.</h2>
+      <p class="lead" style="margin-top:18px">Formu doldurun, bir iş günü içinde dönüş yapalım. İlk görüşme ve hesap analizi ücretsizdir.</p>
+      <dl class="info">
+        <div><dt>Telefon</dt><dd><a href="tel:+905464714570">0546 471 45 70</a></dd></div>
+        <div><dt>E-posta</dt><dd><a href="mailto:limm@limmedya.com.tr">limm@limmedya.com.tr</a></dd></div>
+        <div><dt>Adres</dt><dd>Fethiye Mah., Bursa</dd></div>
+      </dl>
+    </div>
+    <form id="f" novalidate>
+      <div class="row">
+        <label for="ad">Ad soyad<input id="ad" name="ad" autocomplete="name" required></label>
+        <label for="firma">Firma<input id="firma" name="firma" autocomplete="organization"></label>
+      </div>
+      <div class="row">
+        <label for="tel">Telefon<input id="tel" name="tel" type="tel" autocomplete="tel" required></label>
+        <label for="mail">E-posta<input id="mail" name="mail" type="email" autocomplete="email"></label>
+      </div>
+      <div style="display:grid;gap:8px">
+        <span style="font-size:14px;color:#c9cfc4;font-weight:500">İlgilendiğiniz hizmetler</span>
+        <div class="pick" id="pick"></div>
+      </div>
+      <label for="butce">Aylık reklam bütçesi
+        <select id="butce" name="butce">
+          <option>Henüz belli değil</option><option>10.000 ₺ altı</option><option>10.000 – 30.000 ₺</option><option>30.000 – 100.000 ₺</option><option>100.000 ₺ üzeri</option>
+        </select>
+      </label>
+      <label for="mesaj">Mesajınız<textarea id="mesaj" name="mesaj" placeholder="Markanızdan ve hedefinizden kısaca bahsedin"></textarea></label>
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn" type="submit">Gönder</button>
+      <p class="ok" id="ok" role="status">Teşekkürler! E-posta uygulamanızda mesajınız hazırlandı, göndermeniz yeterli. Açılmadıysa <a href="https://wa.me/905464714570" target="_blank" rel="noopener">WhatsApp’tan yazın</a> ya da 0546 471 45 70 numarasını arayın.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="band" style="padding-block:36px">
+  <div class="wrap foot">
+    <a class="logo" href="#ana-sayfa"><svg class="lg" viewBox="0 0 512 512" aria-hidden="true"><circle cx="256" cy="256" r="256" fill="#c6f432"/><path d="M186 132h68v186h104v62H186z" fill="#0f1210"/></svg>Lim Medya</a>
+    <nav aria-label="Alt menü"><a href="#hizmetler">Hizmetler</a><a href="#surec">Süreç</a><a href="#referanslar">Referanslar</a><a href="#iletisim">İletişim</a></nav>
+    <span>© 2026 Lim Medya · Bursa</span>
+  </div>
+</footer>
+
+<script>
+{
+const svcs=[
+ {t:'Sosyal medya yönetimi',d:'Instagram, Facebook ve TikTok hesaplarınızı aylık içerik takvimiyle yönetir, yorum ve mesajları takip ederiz.',k:['İçerik takvimi','Topluluk yönetimi','Aylık rapor'],i:'<rect x="18" y="10" width="48" height="64" rx="10" fill="#0f1210"/><rect x="23" y="18" width="38" height="48" rx="5" fill="#c6f432"/><circle cx="42" cy="38" r="9" fill="none" stroke="#0f1210" stroke-width="3"/><circle cx="54" cy="25" r="2.5" fill="#0f1210"/>'},
+ {t:'Meta reklam yönetimi',d:'Hedef kitle, bütçe ve kreatifleri birlikte planlar; kampanyaları her hafta ölçüp iyileştiririz.',k:['Kampanya kurulumu','Pixel ve dönüşüm','A/B test'],i:'<rect x="10" y="54" width="14" height="20" rx="3" fill="#0f1210"/><rect x="30" y="40" width="14" height="34" rx="3" fill="#0f1210"/><rect x="50" y="22" width="14" height="52" rx="3" fill="#ff5a4e"/><path d="M12 38 L36 24 L48 30 L70 10" stroke="#0f1210" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M60 10 H70 V20" stroke="#0f1210" stroke-width="3.5" fill="none" stroke-linecap="round"/>'},
+ {t:'İçerik üretimi',d:'Ürün ve mekân çekimi, Reels videoları, tasarım ve metin yazarlığı. Markanızın sesine uygun, akışta fark edilen işler.',k:['Fotoğraf','Reels ve video','Grafik tasarım'],i:'<rect x="8" y="22" width="68" height="46" rx="10" fill="#0f1210"/><rect x="28" y="14" width="24" height="12" rx="4" fill="#0f1210"/><circle cx="42" cy="45" r="15" fill="#c6f432"/><circle cx="42" cy="45" r="7" fill="#0f1210"/><circle cx="66" cy="32" r="3" fill="#ff5a4e"/>'},
+ {t:'Web sitesi',d:'Hızlı, mobil uyumlu ve Google’da bulunabilen kurumsal siteler ve kampanya sayfaları kurarız.',k:['Kurumsal site','Açılış sayfası','SEO temelleri'],i:'<rect x="6" y="14" width="72" height="56" rx="8" fill="#0f1210"/><rect x="12" y="26" width="60" height="38" rx="4" fill="#fff"/><circle cx="14" cy="20" r="2.2" fill="#ff5a4e"/><circle cx="21" cy="20" r="2.2" fill="#c6f432"/><rect x="18" y="32" width="30" height="6" rx="3" fill="#0f1210"/><rect x="18" y="42" width="22" height="4" rx="2" fill="#9aa293"/><rect x="18" y="52" width="16" height="7" rx="3.5" fill="#c6f432"/><rect x="52" y="32" width="14" height="26" rx="3" fill="#c6f432"/>'}
+];
+document.getElementById('svc').innerHTML=svcs.map(s=>`<article class="s"><svg viewBox="0 0 84 84" aria-hidden="true">${s.i}</svg><div><h3>${s.t}</h3><p>${s.d}</p><ul>${s.k.map(k=>`<li>${k}</li>`).join('')}</ul></div></article>`).join('');
+
+const steps=[['Tanışma','Markanızı, rakiplerinizi ve hedefinizi dinleriz. Mevcut hesaplarınızı ücretsiz analiz ederiz.'],['Strateji','Hedef kitle, içerik dili, reklam bütçesi ve aylık takvimi tek bir planda netleştiririz.'],['Üretim ve yayın','Çekim, tasarım ve metinler onayınıza gelir; onaylanan içerikler takvime göre yayınlanır.'],['Ölçüm','Her ay erişim, etkileşim ve reklam sonuçlarını raporlar, bir sonraki ayı buna göre ayarlarız.']];
+document.getElementById('steps').innerHTML=steps.map((s,i)=>`<div class="st"><b>${i+1}</b><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+
+const F='font-family="Archivo,sans-serif" font-weight="900"',T='font-family="Inter,sans-serif"';
+const refs=[
+ {c:'Kafe · Instagram gönderisi',t:'Kış menüsü lansmanı',d:'Yeni sıcak içecekler için ürün odaklı gönderi ve 3 karelik kaydırmalı seri.',art:`<rect width="400" height="400" fill="#ffd84a"/><circle cx="270" cy="250" r="110" fill="#fff"/><circle cx="270" cy="250" r="84" fill="#7a3e1d"/><circle cx="270" cy="250" r="84" fill="none" stroke="#c98a55" stroke-width="10" stroke-dasharray="40 30"/><path d="M380 210 q40 0 40 40 t-40 40" stroke="#fff" stroke-width="20" fill="none"/><path d="M250 140 q-14 -20 0 -40 M290 140 q-14 -20 0 -40" stroke="#0f1210" stroke-width="6" fill="none" stroke-linecap="round" opacity=".5"/><text x="32" y="80" ${F} font-size="44" fill="#0f1210">Kış</text><text x="32" y="126" ${F} font-size="44" fill="#0f1210">menüsü</text><text x="32" y="162" ${T} font-size="20" fill="#0f1210">geldi.</text><rect x="32" y="330" width="130" height="40" rx="20" fill="#0f1210"/><text x="97" y="356" text-anchor="middle" ${T} font-weight="600" font-size="16" fill="#ffd84a">Hemen dene</text>`},
+ {c:'Diş kliniği · Meta reklamı',t:'Randevu kampanyası',d:'WhatsApp’a yönlendiren reklam görseli; hedef kitle 5 km çevre.',art:`<rect width="400" height="400" fill="#e8f4ff"/><rect x="0" y="270" width="400" height="130" fill="#1259d6"/><path d="M200 70 c-60 -30 -110 0 -100 60 c8 50 25 90 40 120 c10 20 30 20 34 -6 l10 -50 c3 -12 29 -12 32 0 l10 50 c4 26 24 26 34 6 c15 -30 32 -70 40 -120 c10 -60 -40 -90 -100 -60z" fill="#fff" stroke="#1259d6" stroke-width="6"/><path d="M150 110 q20 -14 40 -4" stroke="#bcd6ff" stroke-width="10" fill="none" stroke-linecap="round"/><text x="200" y="320" text-anchor="middle" ${F} font-size="34" fill="#fff">Gülüşünüze</text><text x="200" y="358" text-anchor="middle" ${F} font-size="34" fill="#fff">ilk kontrol bizden</text>`},
+ {c:'Butik · Reels kapağı',t:'Yeni sezon koleksiyonu',d:'Ürün çekimi, Reels videosu ve katalog reklamları için kapak tasarımı.',art:`<rect width="400" height="400" fill="#ff5a4e"/><rect x="220" y="0" width="180" height="400" fill="#ffb3a8"/><path d="M262 110 l40 -30 l40 30 l30 50 l-30 14 l-10 -14 v190 h-60 v-190 l-10 14 l-30 -14z" fill="#0f1210"/><path d="M282 80 q20 24 40 0" stroke="#ffb3a8" stroke-width="6" fill="none"/><text x="30" y="200" ${F} font-size="52" fill="#fff">Yeni</text><text x="30" y="252" ${F} font-size="52" fill="#fff">sezon</text><circle cx="62" cy="330" r="30" fill="#fff"/><path d="M54 316 L78 330 L54 344 Z" fill="#ff5a4e"/>`},
+ {c:'Spor salonu · Hikâye',t:'Üyelik indirimi',d:'Instagram hikâyesi ve geri sayım çıkartmasıyla dönem kampanyası.',art:`<rect width="400" height="400" fill="#0f1210"/><circle cx="300" cy="120" r="80" fill="#c6f432"/><g fill="#fff"><rect x="214" y="110" width="172" height="20" rx="6"/><rect x="226" y="82" width="22" height="76" rx="6"/><rect x="352" y="82" width="22" height="76" rx="6"/></g><text x="30" y="270" ${F} font-size="60" fill="#c6f432">%30</text><text x="30" y="310" ${T} font-weight="600" font-size="24" fill="#fff">ilk ay üyelik</text><rect x="30" y="336" width="200" height="36" rx="10" fill="#1d231c"/><text x="46" y="361" ${T} font-size="17" fill="#c6f432">Son 3 gün</text>`},
+ {c:'Emlak · Kaydırmalı gönderi',t:'Satılık daire tanıtımı',d:'Plan, oda ve konum bilgisini 5 karelik bir seride anlatan tanıtım.',art:`<rect width="400" height="400" fill="#f1ede4"/><rect x="0" y="300" width="400" height="100" fill="#2f5d50"/><path d="M90 300 v-130 l110 -80 l110 80 v130z" fill="#fff"/><path d="M70 186 l130 -96 l130 96" stroke="#2f5d50" stroke-width="16" fill="none" stroke-linejoin="round"/><rect x="176" y="220" width="48" height="80" fill="#2f5d50"/><rect x="118" y="200" width="40" height="40" fill="#bfe3d6"/><rect x="242" y="200" width="40" height="40" fill="#bfe3d6"/><text x="30" y="360" ${F} font-size="30" fill="#fff">3+1 · Bursa</text><g fill="#2f5d50"><circle cx="170" cy="40" r="5"/><circle cx="190" cy="40" r="5" opacity=".35"/><circle cx="210" cy="40" r="5" opacity=".35"/><circle cx="230" cy="40" r="5" opacity=".35"/></g>`},
+ {c:'Kuaför · Önce ve sonra',t:'Saç boyama tanıtımı',d:'Önce/sonra karşılaştırmalı gönderi ve yerel erişim reklamı.',art:`<rect width="400" height="400" fill="#f7d6e4"/><rect x="200" width="200" height="400" fill="#7a2f5d"/><circle cx="100" cy="200" r="70" fill="#8a6a50"/><circle cx="100" cy="214" r="46" fill="#f3c9a8"/><circle cx="300" cy="200" r="70" fill="#e8a43c"/><circle cx="300" cy="214" r="46" fill="#f3c9a8"/><line x1="200" y1="0" x2="200" y2="400" stroke="#fff" stroke-width="6"/><circle cx="200" cy="200" r="20" fill="#fff"/><path d="M193 192 l-8 8 l8 8 M207 192 l8 8 l-8 8" stroke="#7a2f5d" stroke-width="3" fill="none"/><text x="100" y="340" text-anchor="middle" ${F} font-size="26" fill="#7a2f5d">Önce</text><text x="300" y="340" text-anchor="middle" ${F} font-size="26" fill="#fff">Sonra</text>`}
+];
+document.getElementById('refs').innerHTML=refs.map(r=>`<article class="r"><span class="tag">Örnek çalışma</span><svg viewBox="0 0 400 400" aria-hidden="true">${r.art}</svg><div><small>${r.c}</small><h3>${r.t}</h3><p>${r.d}</p></div></article>`).join('');
+
+const opts=['Sosyal medya','Meta reklamları','İçerik üretimi','Web sitesi'];
+document.getElementById('pick').innerHTML=opts.map((o,i)=>`<label for="h${i}"><input type="checkbox" id="h${i}" name="hizmet" value="${o}">${o}</label>`).join('');
+
+/* hero picture: phone grid and bars */
+const cols=['url(#t1)','#c6f432','url(#t2)','url(#t3)','#0f1210','#ff5a4e','#c6f432','url(#t2)','url(#t1)'];
+let g='';
+cols.forEach((c,i)=>{const x=36+(i%3)*78,y=180+Math.floor(i/3)*78;g+=`<rect x="${x}" y="${y}" width="72" height="72" rx="8" fill="${c}"/>`;if(i===1||i===6)g+=`<path d="M${x+28} ${y+24} L${x+50} ${y+36} L${x+28} ${y+48} Z" fill="#0f1210"/>`;if(i===4)g+=`<circle cx="${x+36}" cy="${y+36}" r="14" fill="#c6f432"/>`;});
+document.getElementById('grid').innerHTML=g;
+const hs=[40,52,48,70,82,96,118];let b='';
+hs.forEach((h,i)=>{b+=`<rect x="${32+i*35}" y="${196-h}" width="24" height="${h}" rx="5" fill="${i===hs.length-1?'#c6f432':'#3a4237'}"/>`;});
+document.getElementById('bars').innerHTML=b;
+
+const f=document.getElementById('f'),err=document.getElementById('err'),ok=document.getElementById('ok');
+f.addEventListener('submit',e=>{e.preventDefault();err.textContent='';ok.classList.remove('show');
+ const ad=f.ad.value.trim(),tel=f.tel.value.trim(),mail=f.mail.value.trim();
+ if(!ad){err.textContent='Lütfen adınızı yazın.';f.ad.focus();return}
+ if(tel.replace(/\D/g,'').length<10){err.textContent='Lütfen geçerli bir telefon numarası yazın.';f.tel.focus();return}
+ if(mail&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(mail)){err.textContent='E-posta adresini kontrol edin.';f.mail.focus();return}
+ const hz=[...f.querySelectorAll('input[name=hizmet]:checked')].map(x=>x.value).join(', ')||'-';
+ const body=`Ad soyad: ${ad}\nFirma: ${f.firma.value.trim()||'-'}\nTelefon: ${tel}\nE-posta: ${mail||'-'}\nHizmetler: ${hz}\nBütçe: ${f.butce.value}\n\n${f.mesaj.value.trim()}`;
+ ok.classList.add('show');
+ try{location.href='mailto:limm@limmedya.com.tr?subject='+encodeURIComponent('Web sitesi teklif talebi: '+ad)+'&body='+encodeURIComponent(body)}catch(x){}
+});
+}
+</script>
+</body>
+</html>
