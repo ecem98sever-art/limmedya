@@ -234,7 +234,7 @@ footer{background:var(--onlime);color:#b7bdb3;border-top:1px solid #2a302a}
       <p class="lead" style="margin-top:18px">Formu doldurun, bir iş günü içinde dönüş yapalım. İlk görüşme ve hesap analizi ücretsizdir.</p>
       <dl class="info">
         <div><dt>Telefon</dt><dd><a href="tel:+905464714570">0546 471 45 70</a></dd></div>
-        <div><dt>E-posta</dt><dd><a href="mailto:limm@limmedya.com.tr">limm@limmedya.com.tr</a></dd></div>
+        <div><dt>E-posta</dt><dd><a href="mailto:ecemse@limmedya.com">ecemse@limmedya.com</a></dd></div>
         <div><dt>Adres</dt><dd>Fethiye Mah., Bursa</dd></div>
       </dl>
     </div>
@@ -318,7 +318,7 @@ f.addEventListener('submit',e=>{e.preventDefault();err.textContent='';ok.classLi
  const hz=[...f.querySelectorAll('input[name=hizmet]:checked')].map(x=>x.value).join(', ')||'-';
  const body=`Ad soyad: ${ad}\nFirma: ${f.firma.value.trim()||'-'}\nTelefon: ${tel}\nE-posta: ${mail||'-'}\nHizmetler: ${hz}\nBütçe: ${f.butce.value}\n\n${f.mesaj.value.trim()}`;
  ok.classList.add('show');
- try{location.href='mailto:limm@limmedya.com.tr?subject='+encodeURIComponent('Web sitesi teklif talebi: '+ad)+'&body='+encodeURIComponent(body)}catch(x){}
+ try{location.href='mailto:ecemse@limmedya.com?subject='+encodeURIComponent('Web sitesi teklif talebi: '+ad)+'&body='+encodeURIComponent(body)}catch(x){}
 });
 }
 </script>
